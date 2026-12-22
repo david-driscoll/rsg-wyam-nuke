@@ -32,7 +32,7 @@
     <PackageReference Include="Wyam.SearchIndex" Version="2.2.9" />
     <PackageReference Include="Wyam.Tables" Version="2.2.9" />
     <PackageReference Include="Wyam.Xmp" Version="2.2.9" />
-    <PackageReference Include="YamlDotNet" Version="8.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
